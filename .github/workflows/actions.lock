@@ -13,7 +13,7 @@ workflows:
         - 'shogo82148/actions-goveralls@v1.11.5'
     '.github/workflows/reviewdog.yml':
         - 'actions/checkout@v7.0.1'
-        - 'reviewdog/action-actionlint@v1.84.1'
+        - 'reviewdog/action-actionlint@v1.85.0'
         - 'reviewdog/action-golangci-lint@v2.10.2'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -43,9 +43,9 @@ dependencies:
         commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
-    'reviewdog/action-actionlint@v1.84.1':
-        ref: 'v1.84.1'
-        commit: 'sha1-ae857e78c1b42b3d0a49637181b09d3d56d402b4'
+    'reviewdog/action-actionlint@v1.85.0':
+        ref: 'v1.85.0'
+        commit: 'sha1-21b0d2b49e827194ccb5d015624c00b5a84c093b'
         owner_id: 48765237
         repo_id: 385059686
     'reviewdog/action-golangci-lint@v2.10.2':
